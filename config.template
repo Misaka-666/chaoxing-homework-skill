@@ -1,0 +1,19 @@
+# 超星学习通作业skill配置
+
+# 是否自动保存答案（true/false）
+AUTO_SAVE=true
+
+# 是否自动提交作业（true/false）
+AUTO_SUBMIT=false
+
+# 提交前是否显示确认对话框（true/false）
+SHOW_CONFIRM=true
+
+# 答题间隔（毫秒）
+ANSWER_DELAY=1000
+
+# 是否记录答题日志（true/false）
+LOG_ANSWERS=true
+
+# 日志文件路径
+LOG_FILE=./logs/answers.log

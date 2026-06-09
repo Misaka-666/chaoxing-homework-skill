@@ -1,0 +1,44 @@
+{
+  "name": "chaoxing-homework",
+  "version": "1.5.0",
+  "description": "自动完成超星学习通（chaoxing.com）上的作业，支持单选题、多选题、判断题、填空题、简答题等多种题型，具有自动重试、异常检测、超时处理等稳定性改进，支持进度显示、实时反馈、日志记录、确认对话框、组合题型、答案格式验证、题目难度分析、知识点分析等增强功能",
+  "author": "OpenCode User",
+  "license": "MIT",
+  "keywords": [
+    "chaoxing",
+    "homework",
+    "education",
+    "automation",
+    "quiz"
+  ],
+  "capabilities": [
+    "browser-automation",
+    "form-filling",
+    "quiz-answering",
+    "answer-checking",
+    "multiple-choice",
+    "true-false",
+    "fill-blank",
+    "short-answer",
+    "auto-retry",
+    "error-detection",
+    "timeout-handling",
+    "rollback",
+    "progress-display",
+    "real-time-feedback",
+    "logging",
+    "confirmation-dialog",
+    "composite-questions",
+    "format-validation",
+    "difficulty-analysis",
+    "knowledge-analysis"
+  ],
+  "dependencies": [
+    "web-access"
+  ],
+  "entry": "SKILL.md",
+  "scripts": {
+    "check-deps": "node scripts/check-deps.mjs",
+    "example": "node scripts/example.mjs"
+  }
+}

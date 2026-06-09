@@ -1,0 +1,21 @@
+# 依赖
+node_modules/
+
+# 日志
+logs/
+*.log
+
+# 配置文件（包含用户特定设置）
+config.env
+
+# 临时文件
+*.tmp
+*.temp
+
+# 编辑器文件
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
